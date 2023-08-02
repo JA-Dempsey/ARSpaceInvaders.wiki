@@ -1,3 +1,6 @@
+# Description
+When this script is attached to an object, it allows for randomized motion that will reflect off any boundary objects given a Boundary tag.
+
 ## Properties
 ### Private
 | Property | Type | Description |
