@@ -27,7 +27,7 @@ Everything from this section should be found within the Scripts folder of the As
 ## Misc/Generic Classes
 * [ActionTimer](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/ActionTimer)
 * [BaseResource]()
-* [LookAt]()
+* [LookAt](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/LookAt)
 * [RandomAngularVelocity]()
 
 ## Player
