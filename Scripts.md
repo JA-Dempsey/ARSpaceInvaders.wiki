@@ -9,7 +9,7 @@ Everything from this section should be found within the Scripts folder of the As
 
 ## Game State
 * [GameExit](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/GameExit)
-* [GamePause]()
+* [GamePause](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/GamePause)
 
 ## Interactions
 * [ButtonClick]()
