@@ -18,6 +18,7 @@ A simple timer to measure a time frame for an action. Given the amount of time i
 
 ### Methods
 | Name | Return Type | Description |
+|---|---|---|
 | Start | void | Allows the countdown timer to countdown. Must call, usually in the Start of a Unity MonoBehavior Script. Without this, the timer will ignore any Updates |
 | Reset | void | Resets the time back to the _timer time, and clears any IsZero flags |
 | Update | void | Given a float deltaTime, will deduct the deltaTime from the current time (_current). It will not deduct beyond 0 and will trigger the IsZero bool flag to true when it reaches 0 |
