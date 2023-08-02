@@ -4,9 +4,9 @@ Global instance manager that manages the state of the game and switches between 
 ## Properties
 
 ### Enum
-| Enum | Description | Enum List |
-| --- | --- | --- |
-| GameState | Binds numbers as a specific state the game is in given as follows: |
+| Enum | Description |
+| --- | --- | 
+| GameState | Binds numbers as a specific state the game is in given as below |
 >     GameStart = 0,
 >     SpawnEnemies = 1,
 >     GamePaused = 2,
