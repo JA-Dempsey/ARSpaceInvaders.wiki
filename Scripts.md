@@ -16,7 +16,7 @@ Everything from this section should be found within the Scripts folder of the As
 
 ## Managers
 * [AudioManager](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/AudioManager)
-* [GameManager]()
+* [GameManager](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/GameManager)
 * [ScoreManager]()
 * [WaveManager]()
 
@@ -26,7 +26,6 @@ Everything from this section should be found within the Scripts folder of the As
 
 ## Misc/Generic Classes
 * [ActionTimer](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/ActionTimer)
-* [BaseResource]()
 * [LookAt](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/LookAt)
 * [RandomAngularVelocity]()
 
