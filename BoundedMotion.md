@@ -15,7 +15,7 @@ When this script is attached to an object, it allows for randomized motion that 
 | Velocity | public float | Indicates the velocity to impart to rigidbody |
 
 
-# Collisions
+## Collisions
 | Method | Type | Description |
 |---|---|---|
 | OnCollisionEnter | Collision | Reflects the GameObject when it collides with a boundary within the game |
