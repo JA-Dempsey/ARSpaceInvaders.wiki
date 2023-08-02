@@ -4,7 +4,7 @@ Everything from this section should be found within the Scripts folder of the As
 
 ## Enemies
 * [BoundedMotion](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/BoundedMotion)
-* [HealthDestructable]()
+* [HealthDestructable](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/HealthDestructable)
 * [Spawner]()
 
 ## Game State
