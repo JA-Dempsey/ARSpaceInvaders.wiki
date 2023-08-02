@@ -45,9 +45,6 @@ Everything from this section should be found within the Scripts folder of the As
 * [Projectile]()
 * [SpawnProjectile]()
 
-## Other
-* [ButtonClick]
-
 ## UI
 * [HighScores]()
 * [HighScoresRowUI]()
