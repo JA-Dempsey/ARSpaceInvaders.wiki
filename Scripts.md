@@ -3,7 +3,7 @@ The following is a list of Scripts found within the ARSpaceInvaders game.
 Everything from this section should be found within the Scripts folder of the Assets for the project.
 
 ## Enemies
-* [BoundedMotion]()
+* [BoundedMotion](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/BoundedMotion)
 * [HealthDestructable]()
 * [Spawner]()
 
