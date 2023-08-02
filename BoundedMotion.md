@@ -12,8 +12,8 @@
 | Velocity | public float | Indicates the velocity to impart to rigidbody |
 
 
-# Collision
-| Method | Description |
-|---|---|
-| OnCollisionEnter | |
+# Collisions
+| Method | Type | Description |
+|---|---|---|
+| OnCollisionEnter | Collision | Reflects the GameObject when it collides with a boundary within the game |
 
