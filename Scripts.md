@@ -8,7 +8,7 @@ Everything from this section should be found within the Scripts folder of the As
 * [Spawner](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/Spawner)
 
 ## Game State
-* [GameExit]()
+* [GameExit](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/GameExit)
 * [GamePause]()
 
 ## Interactions
