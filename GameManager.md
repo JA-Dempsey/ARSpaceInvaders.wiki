@@ -31,7 +31,7 @@ Global instance manager that manages the state of the game and switches between 
 | HandleSpawnEnemies | private | void | Method that allows the handling of enemies, their spawns, and their stats |
 | HandleGamePaused | private | void | Method that deactivates time based updates in order to pause the game |
 | HandleGamePlay | private | void | Method that tracks and updates how the game plays beyond the individual GameObject scripts |
-| HandleLevelWon | private void | Method that saves a player score and handles a level won event |
+| HandleLevelWon | private | void | Method that saves a player score and handles a level won event |
 | HandleGameWon | private | void | Method run when the game is won |
 | HandleGameLost | private | void | Method that handles what occurs when a game is lost |
 | HandleGameQuit | private | void | Method that allows the application to quit |
