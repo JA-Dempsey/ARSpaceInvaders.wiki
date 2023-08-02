@@ -1,5 +1,5 @@
 # Description
-A simple timer to measure a time frame for an action. Given the amount of time in seconds, it will continuously reset and repeat with that given time to track when some action should occur.
+A simple timer to measure a time frame for an action. Given the amount of time in seconds, it allows tracking time for an action. Can be reset to repeatedly countdown for continuous spawning or other action at the given interval.
 
 ## Properties
 ### Private
