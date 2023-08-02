@@ -18,7 +18,7 @@ Everything from this section should be found within the Scripts folder of the As
 * [AudioManager](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/AudioManager)
 * [GameManager](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/GameManager)
 * [ScoreManager](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/ScoreManager)
-* [WaveManager]()
+* [WaveManager](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/WaveManager)
 
 ## Menu
 * [ChangeHealth]()
