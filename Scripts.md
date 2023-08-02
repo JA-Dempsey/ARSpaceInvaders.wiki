@@ -3,6 +3,7 @@ The following is a list of Scripts found within the ARSpaceInvaders game.
 Everything from this section should be found within the Scripts folder of the Assets for the project.
 
 ## Enemies
+* [BoundedMotion]()
 * [HealthDestructable]()
 * [Spawner]()
 
@@ -20,6 +21,7 @@ Everything from this section should be found within the Scripts folder of the As
 * [WaveManager]()
 
 ## Menu
+* [ChangeHealth]()
 * [MenuNavigation]()
 
 ## Misc/Generic Classes
@@ -44,5 +46,10 @@ Everything from this section should be found within the Scripts folder of the As
 * [SpawnProjectile]()
 
 ## Other
+* [ButtonClick]
 
-* [BoundedMotion]()
+## UI
+* [HighScores]()
+* [HighScoresRowUI]()
+* [HighScoresUI]()
+* [ScoreEntry]()
