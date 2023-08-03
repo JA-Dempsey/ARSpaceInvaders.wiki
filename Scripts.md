@@ -42,7 +42,7 @@ Everything from this section should be found within the Scripts folder of the As
 
 ## Projectile
 * [Projectile](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/Projectile)
-* [SpawnProjectile]()
+* [SpawnProjectile](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/PowerupEffect)
 
 ## UI
 * [HighScores]()
