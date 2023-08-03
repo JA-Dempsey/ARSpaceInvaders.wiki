@@ -5,18 +5,33 @@ Script attached to the Player option or prefab that tracks the player's resource
 ### Private
 | Property | Type | Description |
 |---|---|---|
-| MaxHealth | int |
-| MaxHealth | int |
-| MaxHealth | int |
-| MaxHealth | int |
-| MaxHealth | int |
-| MaxHealth | int |
-| MaxHealth | int |
+| _isAlive | bool | Boolean flag. True if the player is alive, otherwise false |
 
 ### Public
 | Property | Type | Description |
 |---|---|---|
+| MaxHealth | int | Maximum health passed to the BaseResource class |
+| MinHealth | int | Minimum health passed to the BaseResource class |
+| MaxShield | int | Maximum shield passed to the BaseResource class |
+| MinShield | int | Minimum shield passed to the BaseResource class |
+| MaxEnergy | int | Maximum energy passed to the BaseResource class |
+| MinEnergy | int | Minimum energy passed to the BaseResource class |
+| CriticalHealth | int | Threshold of health. Values of health below this is considered critical |
+| CriticalShield | int | Threshold of Shield. Values of shield below this is considered critical |
+| CriticalEnergy | int | Threshold of energy. Values of energy below this is considered critical |
+| Health | BaseResource | Reference to Health BaseResource class, used to access any BaseFeature features directly |
+| Shield | BaseResource | Reference to Shield BaseResource class, used to access any BaseFeature features directly |
+| Energy | BaseResource | Reference to Energy BaseResource class, used to access any BaseFeature features directly |
 
 ### Methods
 | Name | Type | Return Type | Description |
 |---|---|---|---|
+| CheckHealth | public | bool | Checks if player is alive using the Health.IsZero flag |
+| DamageHealth | public | void | Method used to reduce the health by the given damage, and maintain flags when resources hit 0 |
+| HealHealth | public | void | Method used to increase health by the given int value |
+| DamageShield | public | void | Method used to reduce the shield current value by the given int damage, and maintain flags when resources hit 0 |
+| RechargeShield | public | void | 
+Method used to increase health by the given int value |
+| DamageEnergy | public | void | Method used to reduce the health by the given damage, and maintain flags when resources hit 0 |
+| RechargeEnergy | public | void | Method used to increase health by the given int value |
+
