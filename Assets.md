@@ -1,4 +1,6 @@
 ## Required Asset List
+The following are required or need replaced to use the project as is. They are not included with the project.
+
 * [Powerups - PowerUp Particles](https://assetstore.unity.com/packages/vfx/particles/powerup-particles-16458)
 * [Aliens - Low Poly Space Invader Set](https://assetstore.unity.com/packages/3d/characters/robots/low-poly-space-invader-set-8410)
 * [Laser Projectiles - Volumetric Lines](https://assetstore.unity.com/packages/tools/particles-effects/volumetric-lines-29160)
