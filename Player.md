@@ -29,9 +29,8 @@ Script attached to the Player option or prefab that tracks the player's resource
 | CheckHealth | public | bool | Checks if player is alive using the Health.IsZero flag |
 | DamageHealth | public | void | Method used to reduce the health by the given damage, and maintain flags when resources hit 0 |
 | HealHealth | public | void | Method used to increase health by the given int value |
-| DamageShield | public | void | Method used to reduce the shield current value by the given int damage, and maintain flags when resources hit 0 |
-| RechargeShield | public | void | 
-Method used to increase health by the given int value |
-| DamageEnergy | public | void | Method used to reduce the health by the given damage, and maintain flags when resources hit 0 |
+| DamageShield | public | void | Method used to reduce the shield current value by the given int damage |
+| RechargeShield | public | void | Method used to increase shield by the given int value |
+| DamageEnergy | public | void | Method used to reduce the energy by the given int energy |
 | RechargeEnergy | public | void | Method used to increase health by the given int value |
 
