@@ -9,5 +9,5 @@ A projectile attached to the GameObject of the projectile containing its meshes/
 
 ### Collisons
 | Name | Type | Description |
-|---|---|---|---|
+|---|---|---|
 | OnTriggerEnter | Collider | Collider that determines when the projectile is destroyed. Shots fired from enemy should be set Projectile while shots fired from Player should be PlayerProjectile. The projectiles will not destroy originating or "friendly" fire |
