@@ -31,7 +31,7 @@ Everything from this section should be found within the Scripts folder of the As
 
 ## Player
 * [BaseResource](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/BaseResource)
-* [Player]()
+* [Player](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/Player)
 * [PlayerShoot](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/PlayerShoot)
 
 ## Powerups
