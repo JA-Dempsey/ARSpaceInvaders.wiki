@@ -30,7 +30,7 @@ Everything from this section should be found within the Scripts folder of the As
 * [RandomAngularVelocity](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/RandomAngularVelocity)
 
 ## Player
-* [BaseResource]()
+* [BaseResource](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/BaseResource)
 * [Player]()
 * [PlayerShoot]()
 
