@@ -38,7 +38,7 @@ Everything from this section should be found within the Scripts folder of the As
 * [HealthPowerup](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/HealthPowerup)
 * [PowerupSpawner]()
 * [PowerupEffect]()
-* [ShieldPowerup]()
+* [ShieldPowerup](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/Shield-Powerup)
 
 ## Projectile
 * [Projectile](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/Projectile)
