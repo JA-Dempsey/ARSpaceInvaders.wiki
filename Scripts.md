@@ -41,7 +41,7 @@ Everything from this section should be found within the Scripts folder of the As
 * [ShieldPowerup]()
 
 ## Projectile
-* [Projectile]()
+* [Projectile](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/Projectile)
 * [SpawnProjectile]()
 
 ## UI
