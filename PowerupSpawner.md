@@ -22,4 +22,4 @@ Attached to an empty GameObject, the PowerupSpawner will spawn Powerups defined 
 | Name | Type | Return Type | Description |
 |---|---|---|---|
 | SpawnPowerup | public | void | Spawns a prefab from the Prefabs[] array at a random location in a circle area defined by the boundary |
-| SetTimer | public | void | Sets and resets the current timer value given a float timer |
+| SetTimer (float time) | public | void | Sets and resets the current timer value given a float time |
