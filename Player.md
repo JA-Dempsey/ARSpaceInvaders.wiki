@@ -27,10 +27,10 @@ Script attached to the Player option or prefab that tracks the player's resource
 | Name | Type | Return Type | Description |
 |---|---|---|---|
 | CheckHealth | public | bool | Checks if player is alive using the Health.IsZero flag |
-| DamageHealth | public | void | Method used to reduce the health by the given damage, and maintain flags when resources hit 0. Will deduct from Shields before deducting Health |
-| HealHealth | public | void | Method used to increase health by the given int value |
-| DamageShield | public | void | Method used to reduce the shield current value by the given int damage. Will deduct Health if the damage is greater than the Shield |
-| RechargeShield | public | void | Method used to increase shield by the given int value |
-| DamageEnergy | public | void | Method used to reduce the energy by the given int energy |
-| RechargeEnergy | public | void | Method used to increase health by the given int value |
+| DamageHealth (int damage) | public | void | Method used to reduce the health by the given damage, and maintain flags when resources hit 0. Will deduct from Shields before deducting Health |
+| HealHealth (int heal) | public | void | Method used to increase health by the given int value |
+| DamageShield (int damage) | public | void | Method used to reduce the shield current value by the given int damage. Will deduct Health if the damage is greater than the Shield |
+| RechargeShield (int recharge) | public | void | Method used to increase shield by the given int value |
+| DamageEnergy (int damage) | public | void | Method used to reduce the energy by the given int energy |
+| RechargeEnergy (int recharge) | public | void | Method used to increase health by the given int value |
 
