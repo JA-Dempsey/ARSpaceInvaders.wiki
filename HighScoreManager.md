@@ -1,5 +1,5 @@
 # Description
-A manager that saves and updates high scores after the game has ended.
+A manager responsible for storing a high score, and keeping them below the TOTAL_TRACKED_SCORES threshold. The high scores are saved using PlayerPrefs locally.
 
 ## Properties
 ### Private
