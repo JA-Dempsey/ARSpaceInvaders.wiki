@@ -19,6 +19,7 @@ Everything from this section should be found within the Scripts folder of the As
 * [GameManager](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/GameManager)
 * [ScoreManager](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/ScoreManager)
 * [WaveManager](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/WaveManager)
+* [HighScoreManager](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/HighScoreManager)
 
 ## Menu
 * [ShowSubmitScoreBox]()
