@@ -9,4 +9,4 @@ The following are required or need replaced to use the project as is. They are n
 * [Satellite - Magellan](https://assetstore.unity.com/packages/3d/vehicles/space/magellan-98970)
 
 ### Music/Sound
-* [Free Laser Weapons](https://assetstore.unity.com/packages/audio/sound-fx/weapons/free-laser-weapons-214929) (for laser sounds)
+* [Free Laser Weapons](https://assetstore.unity.com/packages/audio/sound-fx/weapons/free-laser-weapons-214929) (for player laser sounds)
