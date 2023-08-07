@@ -4,4 +4,4 @@ Welcome to the ARSpaceInvaders wiki!
 ### [Required Assets](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/Assets)
 
 ## Documentation Links
-### [Scripts](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/Scripts)
+### [Script Documentation](https://ja-dempsey.github.io/ARSpaceInvaders/html/index.html)
