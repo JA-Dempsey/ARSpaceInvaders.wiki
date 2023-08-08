@@ -94,6 +94,15 @@ The following contain the important components for debris. The difference betwee
 | Rotation Vector | Rotation imparted to object |
 
 ## Powerups
+
+![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/47327277-11e5-4fd9-82ab-e46392e56f3d)
+
+| Name | Description |
+| ---  | --- |
+| Powerup Scale | How much of an effect the powerup has on the player |
+
+Below some graphics for the powerups are provided.
+
 ### Energy Powerup
 ![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/f272f07b-6869-47ae-8271-c07523096461)
 
