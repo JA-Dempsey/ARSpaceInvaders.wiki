@@ -108,6 +108,7 @@ The following contain the important components for debris. The difference betwee
 The Red Laser and Blue Laser prefabs are similar, with different options depending on what's needed.
 
 ![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/d2773d03-e47b-415e-a633-9ba3935914bf)
+
 From the Volumetric Line Asset, see its documentation - See [Laser Projectiles - Volumetric Lines](https://assetstore.unity.com/packages/tools/particles-effects/volumetric-lines-29160)
 
 ![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/b5e428d7-c46b-413f-b351-8d6874e66086)
