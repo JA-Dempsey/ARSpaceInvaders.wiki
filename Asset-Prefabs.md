@@ -74,7 +74,7 @@ The targeting system for enemies.
 
 ## Debris
 
-#### Health Destructable - See Enemy(https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/Asset-Prefabs#healthdestructible)
+#### Health Destructable - See [Enemy](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/Asset-Prefabs#healthdestructible)
 
 ### Asteroids
 ### Satellite
