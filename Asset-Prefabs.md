@@ -104,6 +104,29 @@ The following contain the important components for debris. The difference betwee
 ![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/8e175512-9b92-4df8-816e-1f27a4891373)
 
 
-## Projectiles
-### Red Laser
-### Blue Laser
+## Projectiles ( Red and Blue Laser)
+The Red Laser and Blue Laser prefabs are similar, with different options depending on what's needed.
+
+![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/d2773d03-e47b-415e-a633-9ba3935914bf)
+From the Volumetric Line Asset, see its documentation - See [Laser Projectiles - Volumetric Lines](https://assetstore.unity.com/packages/tools/particles-effects/volumetric-lines-29160)
+
+![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/b5e428d7-c46b-413f-b351-8d6874e66086)
+
+| Name | Description |
+| ---  | --- |
+| Speed | The speed of the projectile |
+
+
+![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/8c66bf4a-684c-44e8-afe3-d6e06a61b05f)
+
+#### Audio Source
+Used internally in Shoot Audio, leave empty without clip or output.
+
+#### Shoot Audio
+| Name | Description |
+| ---  | --- |
+| Audio | The Audio Sources |
+| Laser clips | The possible sounds to play when shooting. Randomly selected between all options provided |
+
+
+
