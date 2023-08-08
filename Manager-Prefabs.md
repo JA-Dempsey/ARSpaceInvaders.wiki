@@ -3,19 +3,15 @@ In this case, we made prefabs that contain the objects and script necessary to m
 
 All of these prefabs will have the standard Transform, and some may have other standard components used, but this document will focus on the unique parts of each that deal with what the prefab actually does in the game, rather than just its position or other element.
 
+## Gameplay Managers
+The following managers deal with overarching gameplay elements.
+
 ### AudioManager
 Meant to control the background music throughout the game.
 
 ![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/30bdf619-f625-46df-85ff-2a161f98af66)
 
 The main options, other than several controls for the audio source, would be pointing the Script and Source to the desired background music.
-
-### GamePlayScreen
-A prefab that is also a container for other prefabs related to the UI. The GamePlayScreen GameObject itself has two scripts: one to indicate confirmation box on Game Pause, and the other to show a scope, referenced by the editor.
-
-![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/8425e80a-2e8f-4231-bd9c-d29fb45dfff5)
-
-For more information on the UI Prefabs see here.
 
 ### ScoreManager
 Manages the score during gameplay. Responsible for getting the information on enemies and updating that. The prefab itself has an option to indicate the current score and the text to reference for updating.
@@ -32,8 +28,6 @@ Manages the waves of enemies and when they should appear. Determines when a wave
 | Enemy Spawner, Debris Spawner, Powerup Spawner, Wave Text Display, Enemies Remaining Text, Wave Textbackground | These all refer to GameObjects for that named item|
 | Wave | The wave number when the scene loads, can be used to emulate waves for testing |
 | Delay Between Ways | Edits the delay between waves so the player can prepare for it |
-
-
 
 ## Spawners
 Relating to spawning of other objects
