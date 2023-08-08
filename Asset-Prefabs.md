@@ -25,6 +25,14 @@ Contains the Particle System and Sound information for an explosion. Changing op
 
 ![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/061e6c43-a108-4bc9-ab9f-fcb2d532eb45)
 #### HealthDestructible
+| Name | Description |
+| ---  | --- |
+| Health | Health for the projectile |
+| Explosion | Asset to use when projectile destroyed as explosion |
+| Explosion_scale | Size of explosion |
+| Destroy Trigger | Force destruction of projectile |
+| Enable Fade | Enables fade for the explosion |
+| Audio Data | Audio for the explosion |
 
 #### Look At
 Simple script that will force the game object to look at the Selected Target Object (Player)
@@ -33,7 +41,16 @@ Simple script that will force the game object to look at the Selected Target Obj
 
 ![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/2c3abe78-065f-4a7f-bd57-9f2a79a0da26)
 
+#### Spawn Projectile
+| Name | Description |
+| ---  | --- |
+| Delay | Delay before shooting |
+| Projectile Prefab | Projectile to fire |
+| Over Write Speed | Use given speed rather than default |
+| Projectile Speed | The speed to use for projectile |
 
+#### Random Model
+An array of prefabs for enemies to spawn. Also prefabs.
 
 ![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/b693fd09-8e4b-4cb5-b10c-f126d347a1d0)
 
