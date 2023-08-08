@@ -50,11 +50,27 @@ Simple script that will force the game object to look at the Selected Target Obj
 #### Random Model
 An array of prefabs for enemies to spawn. Also prefabs.
 
+---
+
 ![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/b693fd09-8e4b-4cb5-b10c-f126d347a1d0)
 
+#### Closing Speed
+| Name | Description |
+| ---  | --- |
+| Target | Target to close in on |
+| Velocity | Speed of movement toward target |
+| Sideways Velocity | Side to side movement velocity |
+| Cross Velocity | Velocity for cross movements |
+| Distance | Length of distance vector |
 
-
-
+#### Target
+The targeting system for enemies.
+| Name | Description |
+| ---  | --- |
+| Target Color | Color for the indicators |
+| Need Box Indicator | Whether to use box indicator around enemy |
+| Need Arrow Indicator | Whether to use arrow indicator pointing to enemy |
+| Need Distance Text | Text showing distance to enemy |
 
 ## Debris
 ### Asteroids
