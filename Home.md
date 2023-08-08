@@ -5,3 +5,4 @@ Welcome to the ARSpaceInvaders wiki!
 
 ## Documentation Links
 ### [Script Documentation](https://ja-dempsey.github.io/ARSpaceInvaders/html/index.html)
+### [Prefab Documentation](https://ja-dempsey.github.io/ARSpaceInvaders/html/index.html)
