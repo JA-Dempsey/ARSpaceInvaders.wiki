@@ -73,6 +73,9 @@ The targeting system for enemies.
 | Need Distance Text | Text showing distance to enemy |
 
 ## Debris
+
+#### Health Destructable - See Enemy(https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/Asset-Prefabs#healthdestructible)
+
 ### Asteroids
 ### Satellite
 
