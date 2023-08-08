@@ -19,8 +19,6 @@ The bunker, or shield, represents a shield that a player can create to protect t
 ### BunkerExplosion
 Contains the Particle System and Sound information for an explosion. Changing options here would change the look and sounds of things.
 
----
-
 ## Enemy
 
 ![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/061e6c43-a108-4bc9-ab9f-fcb2d532eb45)
