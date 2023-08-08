@@ -80,6 +80,7 @@ The targeting system for enemies.
 
 #### Bounded Motion
 | Name | Description |
+| ---  | --- |
 | Velocity | Velocity for movement of object |
 | Current Velocity | Initial velocity for the object |
 
