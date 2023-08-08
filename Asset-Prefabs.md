@@ -72,7 +72,9 @@ The targeting system for enemies.
 | Need Arrow Indicator | Whether to use arrow indicator pointing to enemy |
 | Need Distance Text | Text showing distance to enemy |
 
-## Debris
+## Debris (Asteroids and Satellite)
+
+The following contain the important components for debris. The difference between the different asteroids and the satellite are the assets used to render the different prefabs.
 
 ![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/3348de83-975d-4171-b7c2-6211f5c8bab7)
 
@@ -90,9 +92,6 @@ The targeting system for enemies.
 | Upper Bound | Maximum for angular velocity |
 | Lower Bound | Minimum for angular velocity |
 | Rotation Vector | Rotation imparted to object |
-
-### Asteroids
-### Satellite
 
 ## Powerups
 ### Energy Powerup
