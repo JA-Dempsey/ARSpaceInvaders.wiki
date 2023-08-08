@@ -74,7 +74,21 @@ The targeting system for enemies.
 
 ## Debris
 
-#### Health Destructable - See [Enemy](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/Asset-Prefabs#healthdestructible)
+![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/3348de83-975d-4171-b7c2-6211f5c8bab7)
+
+#### Health Destructible - See [Enemy - Health Destructible](https://github.com/JA-Dempsey/ARSpaceInvaders/wiki/Asset-Prefabs#healthdestructible)
+
+#### Bounded Motion
+| Name | Description |
+| Velocity | Velocity for movement of object |
+| Current Velocity | Initial velocity for the object |
+
+#### Random Angular Velocity
+| Name | Description |
+| ---  | --- |
+| Upper Bound | Maximum for angular velocity |
+| Lower Bound | Minimum for angular velocity |
+| Rotation Vector | Rotation imparted to object |
 
 ### Asteroids
 ### Satellite
