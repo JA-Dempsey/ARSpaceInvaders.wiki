@@ -95,8 +95,14 @@ The following contain the important components for debris. The difference betwee
 
 ## Powerups
 ### Energy Powerup
+![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/f272f07b-6869-47ae-8271-c07523096461)
+
 ### Health Powerup
+![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/0fc864fc-90a7-4547-867c-9334cf27d566)
+
 ### Shield Powerup
+![image](https://github.com/JA-Dempsey/ARSpaceInvaders/assets/63936305/8e175512-9b92-4df8-816e-1f27a4891373)
+
 
 ## Projectiles
 ### Red Laser
